@@ -1,0 +1,6 @@
+{
+  "name": "FlyerFactory",
+  "description": "Hybrid media engine for church branding with creative AI-generated backgrounds and locked-template compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
